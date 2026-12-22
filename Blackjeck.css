@@ -1,0 +1,46 @@
+h1 {
+    color: goldenrod;
+}
+
+body {
+
+
+    text-align: center;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    background-image: url("/images.png/green2.png");
+    background-size: cover;
+    color: aliceblue;
+    font-weight: bolder;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+p {
+    margin: 7px;
+}
+button {
+
+    transition: transform0.6s;
+    color: #016f32;
+    width: 150px;
+    background-color: rgb(192, 140, 21);
+    padding: 5px;
+    border: none;
+    border-radius: 6px;
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+#message-el {
+    font-style: italic;
+}
+
+.btn {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
